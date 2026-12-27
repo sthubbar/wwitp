@@ -1,32 +1,21 @@
 {
   "site": "twin_primes",
   "n_top": 100,
-  "n_placed": 84,
-  "n_unplaced_no_geocode": 16,
+  "n_placed": 95,
+  "n_unplaced_no_geocode": 5,
   "n_unplaced_no_institution": 0,
   "unplaced": [
-    "#22 Roger A. Horn [University of Utah]",
-    "#33 Melvyn B. Nathanson [Lehman College, CUNY]",
-    "#36 Wouter Castryck [KU Leuven]",
-    "#40 Paul D. Nelson [Aarhus University]",
     "#41 Eytan Paldi [-]",
     "#44 Paul A. Clement [-]",
-    "#45 Pierre Dusart [Université de Limoges]",
-    "#54 Chris Hall [Western University]",
-    "#56 Runbo Li [The High School Affiliated to Renmin University of China]",
-    "#59 Bernard Host [Université Gustave Eiffel]",
-    "#61 Henry J. Ricardo [Medgar Evers College]",
     "#69 Abel Castillo [-]",
-    "#70 Lynn Chua [Google]",
     "#76 Fred B. Holt [Independent]",
-    "#86 Douglas Azevedo [Universidade Tecnologica Federal do Parana]",
     "#95 Jacques Benatar [-]"
   ],
   "maps": [
     {
       "file": "10_top100_overview.png",
-      "stated_count": 84,
-      "drawn_count": 84,
+      "stated_count": 95,
+      "drawn_count": 95,
       "match": true,
       "names": [
         "Janos Pintz",
@@ -50,6 +39,7 @@
         "Peter D. T. A. Elliott",
         "Glyn Harman",
         "Emmanuel Kowalski",
+        "Roger A. Horn",
         "Yoichi Motohashi",
         "Gérald Tenenbaum",
         "Paul Pollack",
@@ -60,13 +50,17 @@
         "Ben Green",
         "Roger C. Baker",
         "Kevin Ford",
+        "Melvyn B. Nathanson",
         "Michael Rosen",
         "Helmut Maier",
+        "Wouter Castryck",
         "Alberto Perelli",
         "Gergely Harcos",
         "Paulo Ribenboim",
+        "Paul D. Nelson",
         "Joni Teräväinen",
         "Andrew V. Sutherland",
+        "Pierre Dusart",
         "Robert J. Lemke Oliver",
         "Olivier Ramaré",
         "M. N. Huxley",
@@ -75,10 +69,14 @@
         "Jean‐Marc Deshouillers",
         "William D. Duke",
         "Adolf Hildebrand",
+        "Chris Hall",
         "Tristan Freiberg",
+        "Runbo Li",
         "Sergey Konyagin",
         "Donald E. Knuth",
+        "Bernard Host",
         "Stephan Baier",
+        "Henry J. Ricardo",
         "Jesse Thorner",
         "Antal Balog",
         "Hongze Li",
@@ -86,6 +84,7 @@
         "Yu-Chen Sun",
         "Chaohua Jia",
         "J. P. Keating",
+        "Lynn Chua",
         "Lior Bary-Soroker",
         "Jori Merikoski",
         "Philippe Michel",
@@ -100,6 +99,7 @@
         "Lola Thompson",
         "Stephan Ramon Garcia",
         "Angel Kumchev",
+        "Douglas Azevedo",
         "Lasse Grimmelt",
         "H. J. Weber",
         "David Lowry-Duda",
@@ -114,12 +114,12 @@
         "Minggao Lu",
         "Dale J. Smith"
       ],
-      "unplaced_no_geocode_in_region": 16
+      "unplaced_no_geocode_in_region": 5
     },
     {
       "file": "11_top100_north_america.png",
-      "stated_count": 38,
-      "drawn_count": 38,
+      "stated_count": 43,
+      "drawn_count": 43,
       "match": true,
       "names": [
         "Daniel A. Goldston",
@@ -135,11 +135,13 @@
         "M. Ram Murty",
         "Carl Pomerance",
         "Peter D. T. A. Elliott",
+        "Roger A. Horn",
         "Paul Pollack",
         "William D. Banks",
         "S. W. Graham",
         "Roger C. Baker",
         "Kevin Ford",
+        "Melvyn B. Nathanson",
         "Michael Rosen",
         "Paulo Ribenboim",
         "Andrew V. Sutherland",
@@ -147,9 +149,12 @@
         "Joseph H. Silverman",
         "William D. Duke",
         "Adolf Hildebrand",
+        "Chris Hall",
         "Tristan Freiberg",
         "Donald E. Knuth",
+        "Henry J. Ricardo",
         "Jesse Thorner",
+        "Lynn Chua",
         "Will Sawin",
         "Alina Carmen Cojocaru",
         "Xuancheng Shao",
@@ -161,12 +166,12 @@
         "Chantal David",
         "Jared Duker Lichtman"
       ],
-      "unplaced_no_geocode_in_region": 6
+      "unplaced_no_geocode_in_region": 1
     },
     {
       "file": "12_top100_europe.png",
-      "stated_count": 34,
-      "drawn_count": 34,
+      "stated_count": 38,
+      "drawn_count": 38,
       "match": true,
       "names": [
         "Janos Pintz",
@@ -181,14 +186,18 @@
         "Jie Wu",
         "Ben Green",
         "Helmut Maier",
+        "Wouter Castryck",
         "Alberto Perelli",
         "Gergely Harcos",
+        "Paul D. Nelson",
         "Joni Teräväinen",
+        "Pierre Dusart",
         "Olivier Ramaré",
         "M. N. Huxley",
         "H. J. J. te Riele",
         "Jean‐Marc Deshouillers",
         "Sergey Konyagin",
+        "Bernard Host",
         "Antal Balog",
         "Yu-Chen Sun",
         "J. P. Keating",
@@ -204,16 +213,17 @@
         "Karl-Heinz Indlekofer",
         "Dale J. Smith"
       ],
-      "unplaced_no_geocode_in_region": 5
+      "unplaced_no_geocode_in_region": 1
     },
     {
       "file": "13_top100_asia.png",
-      "stated_count": 11,
-      "drawn_count": 11,
+      "stated_count": 12,
+      "drawn_count": 12,
       "match": true,
       "names": [
         "Yoichi Motohashi",
         "Richard P. Brent",
+        "Runbo Li",
         "Stephan Baier",
         "Hongze Li",
         "Hao Pan",
@@ -224,23 +234,24 @@
         "Hiroshi Mikawa",
         "Minggao Lu"
       ],
-      "unplaced_no_geocode_in_region": 1
+      "unplaced_no_geocode_in_region": 0
     },
     {
       "file": "14_top100_other.png",
-      "stated_count": 1,
-      "drawn_count": 1,
+      "stated_count": 2,
+      "drawn_count": 2,
       "match": true,
       "names": [
-        "Lior Bary-Soroker"
+        "Lior Bary-Soroker",
+        "Douglas Azevedo"
       ],
-      "unplaced_no_geocode_in_region": 1
+      "unplaced_no_geocode_in_region": 0
     }
   ],
   "geocode_sources": {
     "legacy_gb_cache": 69,
     "verified:2026-06-15(Claude,web; main campus)": 2,
-    "openalex": 7,
+    "openalex": 18,
     "https://openalex.org/I197681013:mgpschool2026-07-04": 1,
     "verified:2026-06-20(Claude,web)": 3,
     "manual:wikipedia-coords 2026-06-19": 1,
